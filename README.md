@@ -167,8 +167,7 @@ The final TabPFN, CatBoost, and retrospective notebooks load a file named:
 ```text
 Final.xlsx
 ```
-
-This file is **not present in the supplied archive**. Place the dataset in the notebook's working directory or edit the relevant `pd.read_excel(...)` path.
+This file is present in **Zenodo** with a DOI of **10.5281/zenodo.22245715**
 
 The notebooks expect a target column named:
 
