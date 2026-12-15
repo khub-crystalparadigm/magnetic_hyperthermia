@@ -167,7 +167,7 @@ The final TabPFN, CatBoost, and retrospective notebooks load a file named:
 ```text
 Final.xlsx
 ```
-This file is present in **Zenodo** with a DOI of **10.5281/zenodo.22245715**
+This file is present in **Zenodo** with a DOI of **10.5281/zenodo.25228631**
 
 The notebooks expect a target column named:
 
